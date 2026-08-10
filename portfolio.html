@@ -1,19 +1,17 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Projetos práticos de Inteligência Artificial do Miguel IA Lab, incluindo orquestradores de agentes, motores de busca RAG e integrações de LLMs.">
-  
+  <meta name="description" content="Portfólio da Dominó Digital — Agente de IA para WhatsApp, criação de vídeos com IA, sites para imobiliárias e automação de currículos personalizados.">
+
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://seublogdeia.com/portfolio.html">
-  <meta property="og:title" content="Portfólio | Miguel IA Lab">
-  <meta property="og:description" content="Veja aplicações reais de IA desenvolvidas por mim.">
-  <meta property="og:image" content="https://seublogdeia.com/assets/og-portfolio.jpg">
+  <meta property="og:url" content="https://dominodigital.com.br/portfolio.html">
+  <meta property="og:title" content="Portfólio | Dominó Digital">
+  <meta property="og:description" content="Soluções reais de IA desenvolvidas pela Dominó Digital para imobiliárias, criadores de conteúdo e empresas.">
 
-  <title>Portfólio | Miguel IA Lab</title>
-
+  <title>Portfólio | Dominó Digital</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -21,84 +19,243 @@
   <!-- HEADER -->
   <header class="header" id="site-header">
     <div class="container nav-container">
-      <a href="index.html" class="logo" id="logo-link">
-        <span class="logo-code">&lt;</span>
-        <span>Miguel IA Lab</span>
-        <span class="logo-code">/&gt;</span>
+      <a href="index.html" class="logo logo-domino" id="logo-link">
+        <div class="logo-icon">
+          <img src="logo/logo_domino_fundo_branco.png" alt="Dominó Digital" class="logo-img logo-img-light">
+          <img src="logo/logotipo_fundo_preto.png" alt="Dominó Digital" class="logo-img logo-img-dark">
+        </div>
+        <div class="logo-text">Dominó <span>Digital</span></div>
       </a>
 
       <nav class="UnderlineNav" id="nav-links">
         <a href="index.html" class="UnderlineNav-item" id="nav-home">Início</a>
-        <a href="blog.html" class="UnderlineNav-item" id="nav-blog">Blog</a>
         <a href="portfolio.html" class="UnderlineNav-item active" id="nav-portfolio">Portfólio</a>
-        <a href="about.html" class="UnderlineNav-item" id="nav-about">Sobre Mim</a>
+        <a href="blog.html" class="UnderlineNav-item" id="nav-blog">Blog</a>
+        <a href="about.html" class="UnderlineNav-item" id="nav-about">Sobre</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro/escuro">
-          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
+        <a href="https://wa.me/5511911492166?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Domin%C3%B3%20Digital." target="_blank" class="btn btn-primary nav-cta btn-pill" id="nav-cta">
+          Falar com a Agência
+        </a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
         </button>
-
         <div class="hamburger" id="hamburger" aria-label="Abrir menu">
-          <span></span>
-          <span></span>
-          <span></span>
+          <span></span><span></span><span></span>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- PORTFOLIO SECTION -->
-  <section class="section" style="padding-top: 120px; min-height: 100vh;">
+  <!-- PAGE HERO -->
+  <div class="page-hero">
     <div class="container">
-      <h1 class="section-title">Portfólio de <span>IA</span></h1>
-      <p class="section-subtitle">Aplicações práticas e experimentos de engenharia desenvolvidos para resolver problemas de orquestração de processos.</p>
-      
-      <!-- Filter and Search -->
+      <div class="section-eyebrow">Portfólio</div>
+      <h1 class="section-title">Soluções de IA <span>que geram resultado</span></h1>
+      <p class="section-subtitle">Veja o que a Dominó Digital já construiu — cada projeto foi desenvolvido para resolver um problema real de negócio com Inteligência Artificial.</p>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO SECTION -->
+  <section class="section" style="min-height: 60vh;">
+    <div class="container">
+
+      <!-- Filter Tabs -->
       <div class="filter-search-container">
         <div class="filter-tabs">
-          <button class="filter-tab active" data-filter="all">Tudo</button>
-          <button class="filter-tab" data-filter="agentes">Agentes</button>
-          <button class="filter-tab" data-filter="rag">RAG / Vetores</button>
-          <button class="filter-tab" data-filter="automacoes">Automações</button>
+          <button class="filter-tab active" data-filter="all">Todos</button>
+          <button class="filter-tab" data-filter="agente-ia">Agentes de IA</button>
+          <button class="filter-tab" data-filter="conteudo">Conteúdo IA</button>
+          <button class="filter-tab" data-filter="web">Web</button>
+          <button class="filter-tab" data-filter="automacao">Automações</button>
         </div>
-        
         <div class="search-box">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           <input type="text" id="search-input" placeholder="Pesquisar projetos...">
         </div>
       </div>
 
       <!-- Projects Grid -->
-      <div class="portfolio-grid" id="portfolio-grid">
-        
-      </div>
+      <div class="portfolio-grid full" id="portfolio-grid">
 
-      <!-- No Results Message -->
+        <!-- ================================================
+             PROJECT 1: WhatsApp Agent (FEATURED)
+             ================================================ -->
+        <div class="project-card featured fade-in-up" data-category="agente-ia">
+          <div class="project-card-media">
+            <iframe
+              src="https://www.youtube.com/embed/9WJHzWS1uQ0"
+              title="Demo: Agente de IA para WhatsApp — Dominó Digital"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="project-card-content">
+            <div class="project-badge purple">⭐ Projeto Principal</div>
+            <h2 class="project-title"><a href="projetos/agente-whatsapp.html">Agente de IA para WhatsApp — Imobiliárias</a></h2>
+            <p class="project-description">
+              Um atendente virtual inteligente que funciona diretamente no WhatsApp da imobiliária. Qualifica leads automaticamente, apresenta imóveis disponíveis, agenda visitas, tira dúvidas e envia propostas — 24 horas por dia, 7 dias por semana, sem precisar de atendente humano.
+            </p>
+            <ul class="project-benefits">
+              <li>Atendimento imediato a qualquer hora — zero tempo de espera</li>
+              <li>Qualificação automática: separa leads quentes dos curiosos</li>
+              <li>Apresentação de imóveis com fotos, preço e localização</li>
+              <li>Agendamento automático de visitas e envio de confirmações</li>
+              <li>Integração com CRM e planilhas da imobiliária</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">Gemini 2.0</span>
+              <span class="project-tech-tag">WhatsApp Business API</span>
+              <span class="project-tech-tag">Python</span>
+              <span class="project-tech-tag">n8n</span>
+              <span class="project-tech-tag">Supabase</span>
+            </div>
+            <div class="project-actions">
+              <a href="projetos/agente-whatsapp.html" class="btn btn-primary">Ver Detalhes do Projeto →</a>
+              <a href="https://wa.me/5511911492166?text=Quero%20um%20agente%20de%20IA%20para%20minha%20imobili%C3%A1ria!" target="_blank" class="btn btn-whatsapp">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Falar no WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================================================
+             PROJECT 2: AI Videos
+             ================================================ -->
+        <div class="project-card fade-in-up" data-category="conteudo">
+          <div class="project-card-media" style="background: linear-gradient(135deg, rgba(91,191,186,0.12), rgba(233,196,106,0.12)); min-height: 260px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 1rem; padding: 2rem;">
+            <div style="font-size: 3.5rem; line-height: 1;">🎬</div>
+            <div style="text-align: center;">
+              <div style="font-size: 0.78rem; font-weight: 600; color: var(--accent-secondary); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 0.25rem;">Conteúdo de IA</div>
+              <div style="font-size: 0.875rem; color: var(--text-secondary);">Vídeos produzidos automaticamente</div>
+            </div>
+          </div>
+          <div class="project-card-content">
+            <div class="project-badge orange">🎬 Conteúdo IA</div>
+            <h2 class="project-title"><a href="projetos/videos-ia.html">Criação de Vídeos com IA — Instagram & YouTube</a></h2>
+            <p class="project-description">
+              Produção de vídeos profissionais de forma 100% automatizada com IA — narração, imagens, legendas e edição. Sem câmera, sem estúdio, sem equipe de produção. Conteúdo consistente publicado todo dia.
+            </p>
+            <ul class="project-benefits">
+              <li>Roteiro e narração gerados por IA com voz humana</li>
+              <li>Imagens e b-roll criados por IA generativa</li>
+              <li>Publicação automática agendada no Instagram e YouTube</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">Runway Gen-3</span>
+              <span class="project-tech-tag">ElevenLabs</span>
+              <span class="project-tech-tag">Gemini</span>
+              <span class="project-tech-tag">CapCut API</span>
+            </div>
+            <div class="project-actions">
+              <a href="projetos/videos-ia.html" class="btn btn-primary">Ver Detalhes do Projeto →</a>
+              <a href="https://wa.me/5511911492166?text=Quero%20criar%20v%C3%ADdeos%20com%20IA%20para%20meu%20Instagram!" target="_blank" class="btn btn-ghost">Falar no WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================================================
+             PROJECT 3: Real Estate Websites
+             ================================================ -->
+        <div class="project-card fade-in-up" data-category="web">
+          <div class="project-card-media" style="background: linear-gradient(135deg, rgba(91,191,186,0.15), rgba(42,157,143,0.15)); min-height: 260px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 1rem; padding: 2rem;">
+            <div style="font-size: 3.5rem; line-height: 1;">🏠</div>
+            <div style="text-align: center;">
+              <div style="font-size: 0.78rem; font-weight: 600; color: var(--accent-primary); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 0.25rem;">Web Design</div>
+              <div style="font-size: 0.875rem; color: var(--text-secondary);">Sites que convertem visitantes em clientes</div>
+            </div>
+          </div>
+          <div class="project-card-content">
+            <div class="project-badge blue">🏠 Web Design</div>
+            <h2 class="project-title"><a href="projetos/sites-imobiliarias.html">Sites para Imobiliárias</a></h2>
+            <p class="project-description">
+              Sites modernos, rápidos e otimizados para SEO especialmente para imobiliárias. Design profissional com catálogo de imóveis, formulários de contato e integração com WhatsApp — projetados para converter.
+            </p>
+            <ul class="project-benefits">
+              <li>Design responsivo e otimizado para celular</li>
+              <li>Catálogo de imóveis com filtros por tipo, bairro e preço</li>
+              <li>SEO local para aparecer no Google da sua cidade</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">HTML / CSS / JS</span>
+              <span class="project-tech-tag">SEO Local</span>
+              <span class="project-tech-tag">WhatsApp CTA</span>
+              <span class="project-tech-tag">Netlify</span>
+            </div>
+            <div class="project-actions">
+              <a href="projetos/sites-imobiliarias.html" class="btn btn-primary">Ver Detalhes do Projeto →</a>
+              <a href="https://wa.me/5511911492166?text=Quero%20um%20site%20para%20minha%20imobili%C3%A1ria!" target="_blank" class="btn btn-ghost">Falar no WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================================================
+             PROJECT 4: Resume Automation (LAST — lower prominence)
+             ================================================ -->
+        <div class="project-card fade-in-up" data-category="automacao" style="opacity: 0.92;">
+          <div class="project-card-media" style="background: linear-gradient(135deg, rgba(42,157,143,0.12), rgba(91,191,186,0.18)); min-height: 260px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 1rem; padding: 2rem;">
+            <div style="font-size: 3.5rem; line-height: 1;">📄</div>
+            <div style="text-align: center;">
+              <div style="font-size: 0.78rem; font-weight: 600; color: var(--accent-success); letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 0.25rem;">Automação</div>
+              <div style="font-size: 0.875rem; color: var(--text-secondary);">Currículos gerados automaticamente por IA</div>
+            </div>
+          </div>
+          <div class="project-card-content">
+            <div class="project-badge green">📄 Automação</div>
+            <h2 class="project-title"><a href="projetos/automacao-curriculos.html">Automação de Currículos Personalizados</a></h2>
+            <p class="project-description">
+              Sistema que gera currículos personalizados e otimizados automaticamente com IA. Ideal para plataformas de RH, coaching de carreira ou candidatos que precisam de currículo adaptado para cada vaga.
+            </p>
+            <ul class="project-benefits">
+              <li>Currículo adaptado ao perfil de cada vaga automaticamente</li>
+              <li>Exportação em PDF e formato web profissional</li>
+              <li>Demo ao vivo disponível para testar agora</li>
+            </ul>
+            <div class="project-tech-tags">
+              <span class="project-tech-tag">Python</span>
+              <span class="project-tech-tag">Gemini API</span>
+              <span class="project-tech-tag">PDF / HTML</span>
+              <span class="project-tech-tag">Netlify</span>
+            </div>
+            <div class="project-actions">
+              <a href="projetos/automacao-curriculos.html" class="btn btn-primary">Ver Detalhes do Projeto →</a>
+              <a href="https://heartfelt-swan-54aaa6.netlify.app/" target="_blank" class="btn btn-ghost">Demo ao Vivo ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end portfolio-grid -->
+
+      <!-- No Results -->
       <div class="no-results" id="no-results">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="10"></circle>
           <line x1="8" y1="12" x2="16" y2="12"></line>
         </svg>
-        <p>Nenhum projeto encontrado com os termos de busca informados.</p>
+        <p>Nenhum projeto encontrado com esse termo.</p>
       </div>
 
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="section-eyebrow" style="justify-content: center; margin: 0 auto 0.75rem auto; display: flex;">Vamos Trabalhar Juntos</div>
+      <h2 class="section-title" style="text-align: center;">Qual dessas soluções<br><span>o seu negócio precisa?</span></h2>
+      <p class="section-subtitle" style="text-align: center; margin-left: auto; margin-right: auto;">
+        Fale com Miguel e receba um diagnóstico gratuito. Em 15 minutos você saberá exatamente qual IA vai impactar mais o seu resultado.
+      </p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/5511911492166?text=Ol%C3%A1!%20Vim%20pelo%20portf%C3%B3lio%20e%20quero%20um%20diagn%C3%B3stico%20gratuito!" target="_blank" class="btn btn-whatsapp btn-lg btn-pill">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Diagnóstico Gratuito via WhatsApp
+        </a>
+      </div>
     </div>
   </section>
 
@@ -107,46 +264,59 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="logo">
-            <span class="logo-code">&lt;</span>
-            <span>Miguel IA Lab</span>
-            <span class="logo-code">/&gt;</span>
+          <a href="index.html" class="logo logo-domino">
+            <div class="logo-icon">
+              <img src="logo/logo_domino_fundo_branco.png" alt="Dominó Digital" class="logo-img logo-img-light">
+              <img src="logo/logotipo_fundo_preto.png" alt="Dominó Digital" class="logo-img logo-img-dark">
+            </div>
+            <div class="logo-text">Dominó <span>Digital</span></div>
           </a>
-          <p>Desenvolvimento, infraestrutura e arquiteturas inteligentes que geram lucro e poupam tempo para empresas.</p>
+          <p>Agência de Inteligência Artificial que automatiza, acelera e impulsiona negócios com IA de verdade.</p>
           <div class="footer-socials">
-            <a href="https://github.com/MIGTH-Miguel" class="social-icon" target="_blank" aria-label="GitHub">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-              </svg>
+            <a href="https://wa.me/5511911492166" class="social-icon" target="_blank" aria-label="WhatsApp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
             <a href="https://www.linkedin.com/in/miguel-angel-17b9022b6/" class="social-icon" target="_blank" aria-label="LinkedIn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                <rect x="2" y="9" width="4" height="12"></rect>
-                <circle cx="4" cy="4" r="2"></circle>
-              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://github.com/MIGTH-Miguel" class="social-icon" target="_blank" aria-label="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
             </a>
           </div>
+        </div>
+        <div>
+          <h3 class="footer-title">Serviços</h3>
+          <ul class="footer-links">
+            <li><a href="portfolio.html" class="footer-link">Agente IA WhatsApp</a></li>
+            <li><a href="portfolio.html" class="footer-link">Vídeos com IA</a></li>
+            <li><a href="portfolio.html" class="footer-link">Sites Imobiliárias</a></li>
+            <li><a href="portfolio.html" class="footer-link">Automação de Currículos</a></li>
+          </ul>
         </div>
         <div>
           <h3 class="footer-title">Navegação</h3>
           <ul class="footer-links">
             <li><a href="index.html" class="footer-link">Início</a></li>
-            <li><a href="blog.html" class="footer-link">Blog</a></li>
             <li><a href="portfolio.html" class="footer-link">Portfólio</a></li>
-            <li><a href="about.html" class="footer-link">Sobre Mim</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="about.html" class="footer-link">Sobre</a></li>
           </ul>
         </div>
         <div>
-          <h3 class="footer-title">Artigos Populares</h3>
+          <h3 class="footer-title">Contato</h3>
           <ul class="footer-links">
-            <li><a href="posts/agentes-de-ia-o-futuro-do-trabalho.html" class="footer-link">Agentes de IA e o Futuro do Trabalho</a></li>
+            <li><a href="https://wa.me/5511911492166" class="footer-link" target="_blank">WhatsApp: (11) 91149-2166</a></li>
+            <li><a href="about.html" class="footer-link">Sobre Miguel Angel</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Miguel IA Lab. Todos os direitos reservados.</p>
-        <p>Dominó Digital // Otimizado com Primer Design System</p>
+        <p>&copy; 2026 Dominó Digital. Todos os direitos reservados.</p>
+        <div class="footer-bottom-brand">
+          <span>Feito com IA</span>
+          <span style="color: var(--accent-secondary);">♥</span>
+          <span>por Miguel Angel</span>
+        </div>
       </div>
     </div>
   </footer>

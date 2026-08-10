@@ -1,19 +1,17 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore artigos, tutoriais de engenharia de prompts e arquiteturas de IA avançadas para impulsionar negócios no Miguel IA Lab.">
-  
+  <meta name="description" content="Blog do Miguel Angel — Artigos sobre Inteligência Artificial, automações, engenharia de prompts e negócios digitais.">
+
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://seublogdeia.com/blog.html">
-  <meta property="og:title" content="Blog | Miguel IA Lab">
-  <meta property="og:description" content="Tutoriais de orquestração de IA autônoma e desenvolvimento prático.">
-  <meta property="og:image" content="https://seublogdeia.com/assets/og-blog.jpg">
+  <meta property="og:url" content="https://dominodigital.com.br/blog.html">
+  <meta property="og:title" content="Blog | Dominó Digital">
+  <meta property="og:description" content="Artigos sobre IA, automações e negócios digitais por Miguel Angel.">
 
-  <title>Blog | Miguel IA Lab</title>
-
+  <title>Blog | Dominó Digital</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -21,105 +19,88 @@
   <!-- HEADER -->
   <header class="header" id="site-header">
     <div class="container nav-container">
-      <a href="index.html" class="logo" id="logo-link">
-        <span class="logo-code">&lt;</span>
-        <span>Miguel IA Lab</span>
-        <span class="logo-code">/&gt;</span>
+      <a href="index.html" class="logo logo-domino" id="logo-link">
+            <div class="logo-icon">
+              <img src="logo/logo_domino_fundo_branco.png" alt="Dominó Digital" class="logo-img logo-img-light">
+              <img src="logo/logotipo_fundo_preto.png" alt="Dominó Digital" class="logo-img logo-img-dark">
+            </div>
+        <div class="logo-text">Dominó <span>Digital</span></div>
       </a>
-
       <nav class="UnderlineNav" id="nav-links">
         <a href="index.html" class="UnderlineNav-item" id="nav-home">Início</a>
-        <a href="blog.html" class="UnderlineNav-item active" id="nav-blog">Blog</a>
         <a href="portfolio.html" class="UnderlineNav-item" id="nav-portfolio">Portfólio</a>
-        <a href="about.html" class="UnderlineNav-item" id="nav-about">Sobre Mim</a>
+        <a href="blog.html" class="UnderlineNav-item active" id="nav-blog">Blog</a>
+        <a href="about.html" class="UnderlineNav-item" id="nav-about">Sobre</a>
       </nav>
-
       <div class="nav-actions">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro/escuro">
-          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
+        <a href="https://wa.me/5511911492166?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Domin%C3%B3%20Digital." target="_blank" class="btn btn-primary nav-cta btn-pill">Falar com a Agência</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+          <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
         </button>
-
-        <div class="hamburger" id="hamburger" aria-label="Abrir menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
+        <div class="hamburger" id="hamburger" aria-label="Abrir menu"><span></span><span></span><span></span></div>
       </div>
     </div>
   </header>
 
-  <!-- BLOG SECTION -->
-  <section class="section" style="padding-top: 120px; min-height: 100vh;">
+  <!-- PAGE HERO -->
+  <div class="blog-page-header">
     <div class="container">
-      <h1 class="section-title">Artigos e <span>Estudos</span></h1>
-      <p class="section-subtitle">Estudos práticos, tutoriais e guias sobre infraestrutura de dados e inteligência artificial aplicada.</p>
-      
+      <div class="section-eyebrow">Blog do Miguel</div>
+      <h1 class="section-title">Artigos sobre <span>IA & Negócios</span></h1>
+      <p class="section-subtitle">Estudos práticos, tutoriais e insights sobre Inteligência Artificial aplicada ao mundo dos negócios.</p>
+    </div>
+  </div>
+
+  <!-- BLOG SECTION -->
+  <section class="section" style="min-height: 60vh;">
+    <div class="container">
+
       <!-- Filter and Search -->
       <div class="filter-search-container">
         <div class="filter-tabs">
           <button class="filter-tab active" data-filter="all">Tudo</button>
           <button class="filter-tab" data-filter="estudos">Estudos</button>
           <button class="filter-tab" data-filter="tutoriais">Tutoriais</button>
-          <button class="filter-tab" data-filter="carreira">Carreira & Negócios</button>
+          <button class="filter-tab" data-filter="negocios">Negócios</button>
         </div>
-        
         <div class="search-box">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           <input type="text" id="search-input" placeholder="Pesquisar artigos...">
         </div>
       </div>
 
-      <!-- Posts Grid (3 Columns) -->
+      <!-- Posts Grid -->
       <div class="posts-grid" id="posts-grid">
-        
-        <article class="post-card Box" data-category="tutoriais">
+
+        <article class="post-card fade-in-up" data-category="tutoriais">
           <div class="post-card-image">
-            <img src="assets/blog_keep-prompting_capa.png" alt="Keep-Prompting: O método para gerenciar instruções no Gemini" style="width: 100%; height: 100%; object-fit: cover;">
+            <img src="assets/blog_keep-prompting_capa.png" alt="Keep-Prompting: O método para gerenciar instruções no Gemini">
           </div>
           <div class="post-card-content">
-            <h3 class="post-title"><a href="posts/metodo-para-gerenciar-instrucoes-no-gemini.html">Keep-Prompting: O método para gerenciar instruções no Gemini</a></h3>
+            <span class="post-category-badge">Tutorial</span>
+            <h2 class="post-title"><a href="posts/metodo-para-gerenciar-instrucoes-no-gemini.html">Keep-Prompting: O método para gerenciar instruções no Gemini</a></h2>
             <p class="post-excerpt">Aprenda o método Keep-Prompting: como transformar o Google Keep em um repositório dinâmico de funções para invocar prompts modulares nativamente no Gemini.</p>
-            <div class="post-author">
-              <div class="post-author-avatar">
-                <img src="assets/profile.jpg" alt="Foto de Miguel" style="width: 100%; height: 100%; object-fit: cover;">
+            <div class="post-meta">
+              <div class="post-meta-avatar">
+                <img src="assets/profile.jpg" alt="Miguel">
               </div>
-              <div class="post-author-info">
-                <span class="author-name">Miguel</span> &bull; 5 de Junho, 2026
-              </div>
+              <span>Miguel</span> &bull; 5 de Junho, 2026
             </div>
-            <a href="posts/metodo-para-gerenciar-instrucoes-no-gemini.html" class="btn btn-primary" style="margin-top: 1rem; width: fit-content; font-size: 0.75rem; padding: 0.25rem 0.75rem;">Ler Artigo</a>
           </div>
         </article>
+
       </div>
 
-      <!-- Load More Button -->
+      <!-- Load More -->
       <div class="load-more-container">
-        <button class="btn btn-primary btn-pill" id="load-more-btn">Carregar mais</button>
+        <button class="btn btn-ghost btn-pill" id="load-more-btn">Carregar mais artigos</button>
       </div>
 
-      <!-- No Results Message -->
+      <!-- No Results -->
       <div class="no-results" id="no-results">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="10"></circle>
-          <line x1="8" y1="12" x2="16" y2="12"></line>
-        </svg>
-        <p>Nenhum artigo encontrado com os termos de busca informados.</p>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+        <p>Nenhum artigo encontrado com esse termo.</p>
       </div>
 
     </div>
@@ -130,46 +111,48 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="logo">
-            <span class="logo-code">&lt;</span>
-            <span>Miguel IA Lab</span>
-            <span class="logo-code">/&gt;</span>
+          <a href="index.html" class="logo logo-domino">
+            <div class="logo-icon">
+              <img src="logo/logo_domino_fundo_branco.png" alt="Dominó Digital" class="logo-img logo-img-light">
+              <img src="logo/logotipo_fundo_preto.png" alt="Dominó Digital" class="logo-img logo-img-dark">
+            </div>
+            <div class="logo-text">Dominó <span>Digital</span></div>
           </a>
-          <p>Desenvolvimento, infraestrutura e arquiteturas inteligentes que geram lucro e poupam tempo para empresas.</p>
-          <div class="footer-socials">
-            <a href="https://github.com/MIGTH-Miguel" class="social-icon" target="_blank" aria-label="GitHub">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-              </svg>
-            </a>
-            <a href="https://www.linkedin.com/in/miguel-angel-17b9022b6/" class="social-icon" target="_blank" aria-label="LinkedIn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                <rect x="2" y="9" width="4" height="12"></rect>
-                <circle cx="4" cy="4" r="2"></circle>
-              </svg>
-            </a>
-          </div>
+          <p>Agência de Inteligência Artificial que automatiza, acelera e impulsiona negócios com IA de verdade.</p>
+        </div>
+        <div>
+          <h3 class="footer-title">Serviços</h3>
+          <ul class="footer-links">
+            <li><a href="portfolio.html" class="footer-link">Agente IA WhatsApp</a></li>
+            <li><a href="portfolio.html" class="footer-link">Vídeos com IA</a></li>
+            <li><a href="portfolio.html" class="footer-link">Sites Imobiliárias</a></li>
+            <li><a href="portfolio.html" class="footer-link">Automação de Currículos</a></li>
+          </ul>
         </div>
         <div>
           <h3 class="footer-title">Navegação</h3>
           <ul class="footer-links">
             <li><a href="index.html" class="footer-link">Início</a></li>
-            <li><a href="blog.html" class="footer-link">Blog</a></li>
             <li><a href="portfolio.html" class="footer-link">Portfólio</a></li>
-            <li><a href="about.html" class="footer-link">Sobre Mim</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="about.html" class="footer-link">Sobre</a></li>
           </ul>
         </div>
         <div>
-          <h3 class="footer-title">Artigos Populares</h3>
+          <h3 class="footer-title">Contato</h3>
           <ul class="footer-links">
-            <li><a href="posts/agentes-de-ia-o-futuro-do-trabalho.html" class="footer-link">Agentes de IA e o Futuro do Trabalho</a></li>
+            <li><a href="https://wa.me/5511911492166" class="footer-link" target="_blank">WhatsApp: (11) 91149-2166</a></li>
+            <li><a href="about.html" class="footer-link">Sobre Miguel Angel</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Miguel IA Lab. Todos os direitos reservados.</p>
-        <p>Dominó Digital // Otimizado com Primer Design System</p>
+        <p>&copy; 2026 Dominó Digital. Todos os direitos reservados.</p>
+        <div class="footer-bottom-brand">
+          <span>Feito com IA</span>
+          <span style="color: var(--accent-secondary);">♥</span>
+          <span>por Miguel Angel</span>
+        </div>
       </div>
     </div>
   </footer>
